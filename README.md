@@ -7,7 +7,7 @@ Here you will find study cases and my portfolio.
 
 <a href="https://www.linkedin.com/in/jonasbartz/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
 <a href="mailto:jonasbartz@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-<a href="https://drive.google.com/file/d/1J6y8vmN8QMU_fvHvepKi2YzJAfUaSawl/view" target="_blank"><img src="https://img.shields.io/badge/Portfolio-555555?style=for-the-badge&logo=googledrive&logoColor=white"></a>
+<a href="https://drive.google.com/file/d/15GqEh6u1g6Ki--UO_3jBcNYo7spKdFSM/view" target="_blank"><img src="https://img.shields.io/badge/Portfolio-555555?style=for-the-badge&logo=googledrive&logoColor=white"></a>
 
 ### About me
 
